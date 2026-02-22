@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 03 | MRU</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@700&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-[#020503] text-green-50 font-['Space+Grotesk']">
+    <canvas id="mechanicsCanvas"></canvas>
+    
+    <main class="relative z-10 max-w-6xl mx-auto px-6 py-20">
+        <a href="index.html" class="back-link hover:text-green-400 transition-colors">← VOLTAR AO HUB</a>
+
+        <h1 class="text-4xl md:text-6xl font-['Syncopate'] title-neon mt-8 mb-6 uppercase leading-tight">
+            Movimento Retilíneo <br> <span class="text-green-500">e Uniforme</span>
+        </h1>
+        <p class="text-xl opacity-60 mb-12 max-w-2xl italic">
+            Velocidade constante e aceleração nula: o corpo percorre distâncias iguais em tempos iguais.
+        </p>
+
+        <section class="glass-neon p-10 rounded-[3rem] border-2 border-green-500/20 mb-12 bg-gradient-to-br from-green-500/5 to-transparent">
+            <h2 class="text-2xl text-green-400 font-bold mb-8 uppercase italic tracking-widest text-center">A Função Horária:</h2>
+            
+            <div class="flex flex-col items-center justify-center space-y-8">
+                <div class="flex items-center justify-center bg-black/40 rounded-3xl border border-green-500/30 p-12 w-full max-w-3xl min-h-[250px]">
+                    <img src="fotos/sorvete.jpg" alt="Fórmula Sorvete S=S0+vt" class="w-full h-auto max-h-[180px] object-contain opacity-95 hover:scale-105 transition-transform duration-500">
+                </div>
+                
+                <p class="text-sm text-green-500/60 uppercase tracking-[0.2em] font-bold italic">Linearização do Espaço em função do Tempo</p>
+            </div>
+        </section>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10 mb-20">
+            
+            <div class="glass-neon p-8 rounded-[2.5rem] border border-green-500/20">
+                <h3 class="text-green-400 font-bold mb-6 uppercase tracking-wider">📈 Gráfico Posição x Tempo</h3>
+                <div class="bg-black/40 rounded-2xl border border-green-500/10 p-6 flex items-center justify-center min-h-[350px]">
+                    <img src="fotos/grafico1.jpg" alt="Gráfico S x t" class="w-full h-auto max-h-[300px] object-contain opacity-90 hover:opacity-100 transition">
+                </div>
+                <p class="mt-4 text-sm opacity-50 italic text-center text-green-200">
+                    A inclinação da reta representa a <b>velocidade (v)</b>.
+                </p>
+            </div>
+
+            <div class="glass-neon p-8 rounded-[2.5rem] border border-green-500/20">
+                <h3 class="text-green-400 font-bold mb-6 uppercase tracking-wider">📉 Gráfico Velocidade x Tempo</h3>
+                <div class="bg-black/40 rounded-2xl border border-green-500/10 p-6 flex items-center justify-center min-h-[350px]">
+                    <img src="fotos/grafico2.jpg" alt="Gráfico v x t" class="w-full h-auto max-h-[300px] object-contain opacity-90 hover:opacity-100 transition">
+                </div>
+                <p class="mt-4 text-sm opacity-50 italic text-center text-green-200">
+                    A área sob a reta representa o <b>deslocamento (ΔS)</b>.
+                </p>
+            </div>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 02 | Cinemática</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@700&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-[#020503] text-green-50 font-['Space+Grotesk']">
+    <canvas id="mechanicsCanvas"></canvas>
+    
+    <main class="relative z-10 max-w-6xl mx-auto px-6 py-20">
+        <a href="index.html" class="back-link">← VOLTAR AO HUB</a>
+
+        <h1 class="text-5xl md:text-7xl font-['Syncopate'] title-neon mt-8 mb-6 uppercase">Cinemática</h1>
+        <p class="text-xl opacity-60 mb-16 max-w-2xl italic">
+            A Cinemática estuda o movimento dos corpos sem analisar as causas que o produzem.
+        </p>
+
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+            <div class="glass-neon p-8 rounded-[2.5rem] border border-green-500/20">
+                <h2 class="text-2xl text-green-400 font-bold mb-6 uppercase flex items-center gap-3">📌 Referencial</h2>
+                <p class="opacity-80 leading-relaxed mb-6">
+                    É o ponto ou sistema adotado para descrever a posição de um corpo. Sem ele, é impossível afirmar se algo está em repouso ou movimento.
+                </p>
+                <div class="rounded-2xl overflow-hidden border border-green-500/10 bg-black/20">
+                    <img src="fotos/referencial.jpg" alt="Exemplo de Referencial" class="w-full h-auto opacity-80 hover:opacity-100 transition">
+                </div>
+            </div>
+
+            <div class="glass-neon p-8 rounded-[2.5rem] border border-green-500/20">
+                <h2 class="text-2xl text-green-400 font-bold mb-6 uppercase flex items-center gap-3">📌 Posição</h2>
+                <p class="opacity-80 leading-relaxed mb-6">
+                    Indica onde o corpo está localizado em relação à origem do referencial adotado (S).
+                </p>
+                <div class="rounded-2xl overflow-hidden border border-green-500/10 bg-black/20">
+                    <img src="fotos/posicao.jpg" alt="Posição no Referencial" class="w-full h-auto opacity-80 hover:opacity-100 transition">
+                </div>
+            </div>
+        </section>
+
+        <section class="glass-neon p-10 rounded-[3rem] border border-green-500/20 mb-12">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div>
+                    <h2 class="text-2xl text-green-400 font-bold mb-6 uppercase">📌 Deslocamento</h2>
+                    <p class="opacity-80 mb-6">Variação da posição entre o ponto final e o ponto inicial.</p>
+                    <div class="flex items-center justify-center bg-black/40 rounded-3xl border border-green-500/30 p-2 min-h-[280px]">
+                        <img src="fotos/deslocamento.jpg" alt="Fórmula Deslocamento" class="w-full max-w-[450px] h-auto object-contain">
+                    </div>
+                </div>
+                <div>
+                    <h2 class="text-2xl text-green-400 font-bold mb-6 uppercase">📌 Velocidade Média</h2>
+                    <p class="opacity-80 mb-6">
+                        Razão entre o deslocamento e o intervalo de tempo decorrido. <br> 
+                        <span class="text-sm italic text-green-500/70">velocidade = distância / intervalo de tempo</span>
+                    </p>
+                    <div class="flex items-center justify-center bg-black/40 rounded-3xl border border-green-500/30 p-2 min-h-[280px]">
+                        <img src="fotos/velocidade.jpg" alt="Fórmula Velocidade Média" class="w-full max-w-[450px] h-auto object-contain">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="glass-neon p-12 rounded-[3rem] border-2 border-green-500/40 mb-12 relative overflow-hidden">
+            <div class="relative z-10">
+                <h2 class="text-3xl font-bold text-center text-green-400 mb-10 uppercase tracking-tighter">Conversão de Unidades</h2>
+                <div class="flex flex-col md:flex-row items-center justify-around gap-8">
+                    <div class="text-center p-8 bg-black/50 rounded-2xl border border-green-500/10 w-full md:w-72">
+                        <span class="text-xs text-green-500 block mb-2 uppercase tracking-widest">Unidade SI</span>
+                        <span class="text-5xl font-bold">m/s</span>
+                    </div>
+                    
+                    <div class="flex flex-col items-center">
+                        <div class="p-4 bg-green-500/10 rounded-full border border-green-500/20 mb-2">
+                            <p class="text-lg font-bold text-green-400 cintilante uppercase">Fator 3,6</p>
+                        </div>
+                        <span class="text-green-500/40 text-xs">Multiplica ou Divide</span>
+                    </div>
+
+                    <div class="text-center p-8 bg-black/50 rounded-2xl border border-green-500/10 w-full md:w-72">
+                        <span class="text-xs text-green-500 block mb-2 uppercase tracking-widest">Prática</span>
+                        <span class="text-5xl font-bold">km/h</span>
+                    </div>
+                </div>
+                <div class="mt-12 p-6 bg-white/5 rounded-2xl text-center">
+                    <p class="text-xl italic opacity-90">
+                        Exemplos: <br>
+                        <span class="text-green-400 font-bold">90 km/h ÷ 3,6 = 25 m/s</span> <br>
+                        <span class="text-green-400 font-bold">60 km/h ÷ 3,6 = 16,6 m/s</span>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="glass-neon p-10 rounded-[3rem] border border-green-500/20 mb-20">
+            <div class="grid grid-cols-1 md:grid-cols-2 items-center gap-12">
+                <div>
+                    <h2 class="text-3xl text-green-400 font-bold mb-6 uppercase italic">📌 Aceleração Média</h2>
+                    <p class="opacity-80 leading-relaxed text-lg mb-8">
+                        Mede a rapidez com que a velocidade de um corpo varia em um determinado intervalo de tempo.
+                    </p>
+                    <div class="p-8 bg-green-500/10 border-l-8 border-green-500 rounded-r-2xl inline-block">
+                        <span class="block text-xs uppercase text-green-500 font-bold mb-1 tracking-tighter">Unidade SI</span>
+                        <span class="text-4xl font-bold tracking-tight">m/s²</span>
+                    </div>
+                </div>
+                <div class="flex items-center justify-center p-4 bg-black/40 rounded-[2.5rem] border border-dashed border-green-500/30 min-h-[350px]">
+                    <img src="fotos/aceleracao.jpg" alt="Fórmula de Aceleração" class="w-full max-w-[550px] h-auto opacity-95 object-contain hover:scale-105 transition duration-500">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

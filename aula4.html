@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 04 | MRUV</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@700&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-[#020503] text-green-50 font-['Space+Grotesk']">
+    <canvas id="mechanicsCanvas"></canvas>
+    
+    <main class="relative z-10 max-w-6xl mx-auto px-6 py-20">
+        <a href="index.html" class="back-link">← VOLTAR AO HUB</a>
+
+        <h1 class="text-4xl md:text-6xl font-['Syncopate'] title-neon mt-8 mb-6 uppercase leading-tight">
+            Movimento Retilíneo <br> <span class="text-green-500">Uniformemente Variado</span>
+        </h1>
+        <p class="text-xl opacity-60 mb-16 max-w-2xl italic">Aceleração constante: a velocidade muda de forma uniforme ao longo do tempo.</p>
+
+        <section class="glass-neon p-10 rounded-[3rem] border border-green-500/20 mb-12">
+            <h2 class="text-2xl text-green-400 font-bold mb-10 uppercase text-center tracking-widest">Equações Fundamentais</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+                <div class="flex flex-col items-center p-8 bg-black/40 rounded-3xl border border-green-500/30 min-h-[250px]">
+                    <span class="text-xs text-green-500 mb-4 uppercase font-bold">Posição (Função Horária)</span>
+                    <img src="fotos/grafico100.jpg" alt="Equação do Sorvetão" class="w-full h-auto max-h-[120px] object-contain">
+                </div>
+
+                <div class="flex flex-col items-center p-8 bg-black/40 rounded-3xl border border-green-500/30 min-h-[250px]">
+                    <span class="text-xs text-green-500 mb-4 uppercase font-bold">Velocidade (Função Horária)</span>
+                    <img src="fotos/grafico101.jpg" alt="Equação da Velocidade" class="w-full h-auto max-h-[120px] object-contain">
+                </div>
+            </div>
+
+            <div class="flex flex-col items-center p-8 bg-black/40 rounded-3xl border border-green-500/40 max-w-2xl mx-auto min-h-[250px]">
+                <span class="text-xs text-green-500 mb-4 uppercase font-bold">Equação de Torricelli</span>
+                <img src="fotos/grafico102.jpg" alt="Equação de Torricelli" class="w-full h-auto max-h-[120px] object-contain">
+            </div>
+        </section>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+            <div class="glass-neon p-8 rounded-[2.5rem] border border-green-500/20">
+                <h3 class="text-green-400 font-bold mb-4 uppercase text-sm">📈 Posição x Tempo (Parábola)</h3>
+                <div class="bg-black/60 rounded-2xl p-6 min-h-[300px] flex items-center justify-center border border-green-500/10">
+                    <img src="fotos/grafico_1.jpg" alt="Gráfico de Parábola MRUV" class="w-full h-auto max-h-[250px] object-contain">
+                </div>
+            </div>
+
+            <div class="glass-neon p-8 rounded-[2.5rem] border border-green-500/20">
+                <h3 class="text-green-400 font-bold mb-4 uppercase text-sm">📉 Velocidade x Tempo (Reta Inclinada)</h3>
+                <div class="bg-black/60 rounded-2xl p-6 min-h-[300px] flex items-center justify-center border border-green-500/10">
+                    <img src="fotos/grafico_2.jpg" alt="Gráfico de Reta MRUV" class="w-full h-auto max-h-[250px] object-contain">
+                </div>
+            </div>
+        </div>
+
+        <section class="glass-neon p-8 rounded-[2.5rem] border border-green-500/20 mb-20">
+            <h3 class="text-green-400 font-bold mb-4 uppercase text-sm">📊 Aceleração x Tempo (Constante)</h3>
+            <div class="bg-black/60 rounded-2xl p-10 min-h-[300px] flex items-center justify-center border border-green-500/10">
+                <img src="fotos/grafico_3.jpg" alt="Gráfico de Aceleração Constante" class="w-full h-auto max-h-[250px] object-contain">
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

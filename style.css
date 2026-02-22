@@ -1,0 +1,65 @@
+:root { --neon-green: #22c55e; }
+
+#mechanicsCanvas {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    z-index: 0; pointer-events: none;
+}
+
+.title-neon {
+    background: linear-gradient(180deg, #fff 0%, var(--neon-green) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 0 30px rgba(34, 197, 94, 0.6));
+}
+
+.glass-neon {
+    background: rgba(2, 10, 5, 0.95);
+    backdrop-filter: blur(20px);
+}
+
+.sci-card-container {
+    border: 2px solid rgba(34, 197, 94, 0.4);
+    border-radius: 2.5rem;
+    padding: 2.5rem;
+    transition: all 0.4s ease;
+    background: rgba(2, 10, 5, 0.9);
+}
+
+.sci-card-container:hover {
+    border-color: var(--neon-green);
+    box-shadow: 0 0 40px rgba(34, 197, 94, 0.3);
+    transform: translateY(-5px);
+}
+
+.timeline-dot {
+    position: absolute; left: 50%; transform: translateX(-50%);
+    width: 24px; height: 24px; background: var(--neon-green);
+    border: 4px solid #020503; border-radius: 50%;
+    box-shadow: 0 0 20px var(--neon-green); z-index: 20;
+}
+
+.sci-photo {
+    width: 140px; height: 140px; border-radius: 1.5rem;
+    object-fit: cover; border: 2px solid var(--neon-green);
+    margin-bottom: 1.5rem;
+}
+
+.sci-description { font-size: 1.15rem; line-height: 1.7; color: #f0fdf4; }
+
+strong { color: var(--neon-green); font-weight: 700; }
+
+.option-btn {
+    width: 100%; text-align: left; padding: 1.5rem; margin-bottom: 1rem;
+    border-radius: 1.25rem; background: rgba(255,255,255,0.03);
+    border: 2px solid rgba(34, 197, 94, 0.15); transition: 0.3s; color: white;
+}
+
+.option-btn:hover:not(:disabled) { border-color: var(--neon-green); background: rgba(34, 197, 94, 0.1); }
+.correct { border-color: var(--neon-green) !important; color: var(--neon-green) !important; background: rgba(34, 197, 94, 0.1) !important;}
+.wrong { border-color: #ef4444 !important; color: #fca5a5 !important; }
+
+#history-content {
+    transition: max-height 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+audio::-webkit-media-controls-panel { background-color: var(--neon-green); }
